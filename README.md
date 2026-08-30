@@ -14,7 +14,7 @@ Final-year Computer Science student building **high-reliability backend systems,
 - ⚡ **Systems & Networking:** Experience in socket programming (custom ACK/PING-PONG protocols), SOCKS5/reverse proxy auto-routing, and cryptography (AES-128/Fernet bitwise LSB encoding).
 - ☁️ **Cloud & Serverless:** Architecting multi-worker distributed pipelines with Cloudflare Workers, Queues, D1 (SQLite), and Redis.
 
-📬 **Reach out:** [saman12382usp@gmail.com](mailto:saman12382usp@gmail.com) · [LinkedIn](#) · [Portfolio](https://saman12382usp.github.io)
+📬 **Reach out:** [saman12382usp@gmail.com](mailto:saman12382usp@gmail.com) · [LinkedIn](#) · [Portfolio](https://saman-ghorayshi.github.io)
 
 <br/>
 
