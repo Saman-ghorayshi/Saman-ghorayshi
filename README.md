@@ -1,51 +1,51 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=120&section=header&text=Saman%20Ghorayshi&fontSize=36&fontColor=ffffff&fontAlignY=40&desc=Backend%20Engineer%20%C2%B7%20Python%20%C2%B7%20C%2B%2B%20%C2%B7%20ML&descSize=14&descColor=a0a0a0&descAlignY=62&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:334155&height=120&section=header&text=Backend%20&%20Systems%20Engineer&fontSize=32&fontColor=ffffff&fontAlignY=40&desc=Python%20%C2%B7%20Node.js%20%C2%B7%20C%2B%2B%20%C2%B7%20Cloudflare%20%C2%B7%20Distributed%20Systems&descSize=14&descColor=94a3b8&descAlignY=65&animation=fadeIn" width="100%"/>
 
 </div>
 
 <br/>
 
-## About
+## 👨‍💻 About Me
 
-Python & C++20 | Backend & Frontend | Automation, I build practical projects in Python and C++20, including web scrapers, automation tools, web applications, ML pipelines, AI/LLM integrations, and Cloudflare Workers services. I also focus on automated testing with pytest and maintain extensive test coverage across my projects.
+Final-year Computer Science student building **high-reliability backend systems, custom networking tools, and event-driven cloud pipelines** in Python, Node.js, and C++. 
 
-Currently looking for internship or junior opportunities in backend, frontend, testing, automation, or AI/ML.  saman12382usp@gmail.com.
+- 🛡️ **Reliability First:** Strong focus on Test-Driven Development (TDD) with **340+ automated unit & integration tests** across repositories.
+- ⚡ **Systems & Networking:** Experience in socket programming (custom ACK/PING-PONG protocols), SOCKS5/reverse proxy auto-routing, and cryptography (AES-128/Fernet bitwise LSB encoding).
+- ☁️ **Cloud & Serverless:** Architecting multi-worker distributed pipelines with Cloudflare Workers, Queues, D1 (SQLite), and Redis.
+
+📬 **Reach out:** [saman12382usp@gmail.com](mailto:saman12382usp@gmail.com) · [LinkedIn](#) · [Portfolio](https://saman12382usp.github.io)
 
 <br/>
 
-## Tech Stack
+## 🛠️ Core Tech Stack
 
 <table>
 <tr>
 <td valign="top" width="33%">
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-</td>
-<td valign="top" width="33%">
-
-**Frameworks & Tools**
-
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![raylib](https://img.shields.io/badge/raylib-000000?style=flat-square&logo=raylib&logoColor=white)
+**Languages & Systems**
+- **Python** (AsyncIO, pytest, FastAPI)
+- **Node.js** (Cloudflare Workers, Async/Await)
+- **C++20** (Algorithms, State-Space Search)
+- **SQL** (PostgreSQL, SQLite / Cloudflare D1)
 
 </td>
 <td valign="top" width="33%">
 
-**Cloud & DevOps**
+**Backend & Architecture**
+- **Architecture:** REST APIs, Event-Driven Queues
+- **Networking:** Sockets (TCP/UDP), SOCKS5 Proxies
+- **Storage:** D1 SQLite, KV, Redis caching
+- **Security:** AES-128, Hashed Auth, Rate-limiting
 
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+</td>
+<td valign="top" width="33%">
+
+**Tools & DevOps**
+- **Testing:** `pytest`, `node:test`, TDD, CI/CD
+- **DevOps:** Docker, Linux/Unix, Git, GitHub Actions
+- **Automation:** Selenium, Playwright, FFmpeg
 
 </td>
 </tr>
@@ -53,93 +53,60 @@ Currently looking for internship or junior opportunities in backend, frontend, t
 
 <br/>
 
-## ML & Data Projects
+## 🌟 Featured Backend Projects
 
 <table>
 <tr>
 <td width="50%">
 
-### [Employee Attrition ROI Optimizer](https://github.com/Saman-ghorayshi/Employee_Attrition_ROI_Optimizer)
+### 🐋 [WhaleSignal](https://github.com/saman-ghorayshi/whalesignal)
+*Event-Driven On-Chain Intelligence Pipeline*
 
-Logistic regression + SMOTE pipeline that predicts which employees will leave, then finds the optimal intervention threshold to maximize net profit.
-
-- K-Means clustering for employee segmentation
-- SHAP explainability for feature attribution
-- Threshold optimization: ~$62k net profit at 0.73 cutoff
-- Random Forest benchmark included
-
-</td>
-<td width="50%">
-
-### [undetect](https://github.com/Saman-ghorayshi/undetect)
-
-6-stage pipeline that alters AI-generated images to reduce detector scores.
-
-- Metadata stripping, color jitter, resize cycles
-- Film grain, adversarial noise, FFT manipulation
-- JPEG round-trip for artifact harmonization
-- Tested against DeepAI: scores reduced 40-100%
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### [whalesignal](https://github.com/Saman-ghorayshi/whalesignal)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![stars](https://img.shields.io/github/stars/Saman-ghorayshi/whalesignal?style=flat-square&color=yellow)
-
-On-chain whale detection + AI trade-signal pipeline. Cloudflare Workers + D1 + Queues. Detects large BTC/ETH moves, routes through Gemini for analysis, sends Telegram alerts. 67 tests.
+- Architected a 3-worker pipeline (Scanner → Analyst → Bot) on **Cloudflare Workers, Queues, and D1**.
+- Decoupled cron block scanning from multi-provider LLM analysis via asynchronous queues.
+- Reduced AI operating costs by **~80%** using rule-based scoring and template pre-filtering.
+- **67 automated tests** covering queue flow, caching budgets, and failovers.
 
 </td>
 <td width="50%">
 
-### [jobfiner](https://github.com/Saman-ghorayshi/jobfiner)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+### 🔋 [Battery Music Notifier & Guard](https://github.com/saman-ghorayshi/battery-music-notifier)
+*Cross-Platform Anti-Theft & Intrusion Detection System*
 
-Persian job scraper + AI matcher. Scrapes 5 job boards, scores fit against CV, auto-applies with Selenium. 141 tests.
+- Engineered a 4-tier network failover (USB ADB tunnel → UDP beacon → HTTPS Worker Relay → Telegram).
+- Auto-probes local SOCKS5 proxy ports (v2ray, Clash, Hiddify) with handshake verification to survive network censorship.
+- Automated webcam intruder capture on failed Windows logons (Event 4625) with local face verification.
+- **80+ automated tests** verifying socket ACKs, brute-force shields, and rate limits.
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### [EntropyEngine](https://github.com/Saman-ghorayshi/EntropyEngine)
-![C++](https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+### 🕵️ [text-steganography](https://github.com/saman-ghorayshi/text-steganography)
+*Multi-Format Encryption & Bitwise Steganography Engine*
 
-Water-sort puzzle solver and visualizer. A* search with canonicalized state dedup so permutation-equivalent boards are never re-expanded. raylib rendering.
+- Implemented AES-128 (Fernet) encryption and LSB encoding across PNG pixels, 16-bit PCM WAV samples, and text.
+- Designed a 4-byte big-endian length-framing header for deterministic decoding.
+- Engineered lossy-format rejection guards (rejecting MP3/JPEG) to prevent silent payload corruption.
+- Includes a self-contained Web Crypto client demo and an automated test suite.
 
 </td>
 <td width="50%">
 
-### [text-steganography](https://github.com/Saman-ghorayshi/text-steganography)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![stars](https://img.shields.io/github/stars/Saman-ghorayshi/text-steganography?style=flat-square&color=yellow)
+### 🔍 [JobFiner](https://github.com/saman-ghorayshi/jobfiner)
+*Automated Scraping & Semantic Matcher Pipeline*
 
-Hide messages in whitespace, zero-width Unicode, WAV, and PNG frames. Password-based encryption. Live demo on Pages. Includes steganalysis detect mode.
+- Scrapes and normalizes listings across 5 job platforms with anti-bot measures (human typing, proxy rotation).
+- Implemented TF-IDF and semantic similarity scoring to evaluate job requirements against CV candidate profiles.
+- Backed by **141 automated tests** covering parsing resilience, deduping, and scoring logic.
 
 </td>
 </tr>
 </table>
-
-<br/>
-
-<!-- The "professional buttons that link to something" -->
-## Contact
-
-<a href="mailto:saman12382usp@gmail.com"><img src="https://img.shields.io/badge/Email-saman12382usp@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/Saman-ghorayshi"><img src="https://img.shields.io/badge/GitHub-Saman--ghorayshi-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://saman-ghorayshi.github.io"><img src="https://img.shields.io/badge/Portfolio-saman--ghorayshi.github.io-4A154B?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
 
 <br/>
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=80&section=footer" width="100%"/>
-
+  <sub>Built with precision and tested thoroughly.</sub>
 </div>
