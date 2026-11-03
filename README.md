@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:334155&height=120&section=header&text=Backend%20&%20Systems%20Engineer&fontSize=32&fontColor=ffffff&fontAlignY=40&desc=Python%20%C2%B7%20Node.js%20%C2%B7%20C%2B%2B%20%C2%B7%20Cloudflare%20%C2%B7%20Distributed%20Systems&descSize=14&descColor=94a3b8&descAlignY=65&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:334155&height=120&section=header&text=Systems,%20Web3%20&%20Security%20Engineer&fontSize=28&fontColor=ffffff&fontAlignY=40&desc=Cryptography%20%C2%B7%20WebAuthn%20%C2%B7%20Multi-Chain%20QA%20%C2%B7%20Cloudflare%20Edge%20%C2%B7%20Python&descSize=13&descColor=94a3b8&descAlignY=65&animation=fadeIn" width="100%"/>
 
 </div>
 
@@ -8,13 +8,13 @@
 
 ## 👨‍💻 About Me
 
-Final-year Computer Science student building **high-reliability backend systems, custom networking tools, and event-driven cloud pipelines** in Python, Node.js, and C++. 
+Software & Systems Engineer specialized in **cryptographic privacy tools, high-reliability edge pipelines, and adversarial Web3 / DeFi quality assurance**.
 
-- 🛡️ **Reliability First:** Strong focus on Test-Driven Development (TDD) with **340+ automated unit & integration tests** across repositories.
-- ⚡ **Systems & Networking:** Experience in socket programming (custom ACK/PING-PONG protocols), SOCKS5/reverse proxy auto-routing, and cryptography (AES-128/Fernet bitwise LSB encoding).
-- ☁️ **Cloud & Serverless:** Architecting multi-worker distributed pipelines with Cloudflare Workers, Queues, D1 (SQLite), and Redis.
+- 🛡️ **Test-Driven & Adversarial:** 350+ automated unit, fuzzing, and live integration tests across production repositories. Passionate about uncovering the silent consensus errors, race conditions, and RPC dropouts that unit tests miss.
+- 🔐 **Cryptography & Systems:** Zero-dependency implementation of WebAuthn passkey assertion (raw COSE/CBOR binary parsing), client-side AES-256-GCM encryption, and custom on-device quantized neural embeddings.
+- ⚡ **Multi-Chain & Cloud Edge:** Production serverless pipelines across Solana, EVM (Ethereum, Base, BSC, Arbitrum), Bitcoin, and TRON using Cloudflare Workers, Queues, and D1 SQLite.
 
-📬 **Reach out:** [saman12382usp@gmail.com](mailto:saman12382usp@gmail.com) · [LinkedIn](#) · [Portfolio](https://saman-ghorayshi.github.io)
+📬 **Direct Contact:** [Telegram: @saman_ghorayshi](https://t.me/saman_ghorayshi) · [Email](mailto:saman12382usp@gmail.com) · [Portfolio](https://saman-ghorayshi.github.io) · [Twitter/X](https://x.com/saman_ghorayshi)
 
 <br/>
 
@@ -24,28 +24,29 @@ Final-year Computer Science student building **high-reliability backend systems,
 <tr>
 <td valign="top" width="33%">
 
-**Languages & Systems**
-- **Python** (AsyncIO, pytest, FastAPI)
-- **Node.js** (Cloudflare Workers, Async/Await)
-- **C++20** (Algorithms, State-Space Search)
-- **SQL** (PostgreSQL, SQLite / Cloudflare D1)
+**Blockchains & Security**
+- **Solana** (Anchor, PDAs, Claim Tickets)
+- **EVM** (Ethereum, Base, BSC, Arbitrum)
+- **Bitcoin & TRON** (Mempool & Block RPCs)
+- **Crypto:** AES-256-GCM, PBKDF2, WebAuthn
 
 </td>
 <td valign="top" width="33%">
 
-**Backend & Architecture**
-- **Architecture:** REST APIs, Event-Driven Queues
-- **Networking:** Sockets (TCP/UDP), SOCKS5 Proxies
-- **Storage:** D1 SQLite, KV, Redis caching
-- **Security:** AES-128, Hashed Auth, Rate-limiting
+**Backend & Reliability**
+- **Languages:** Python (AsyncIO, FastAPI), TypeScript
+- **Cloud/Edge:** Cloudflare Workers, D1 SQLite, R2
+- **Patterns:** Outbox Queues, Circuit Breakers, Idempotency
+- **Databases:** PostgreSQL, SQLite, Redis
 
 </td>
 <td valign="top" width="33%">
 
-**Tools & DevOps**
-- **Testing:** `pytest`, `node:test`, TDD, CI/CD
-- **DevOps:** Docker, Linux/Unix, Git, GitHub Actions
-- **Automation:** Selenium, Playwright, FFmpeg
+**QA & Test Automation**
+- **Testing:** `node:test`, `pytest`, `vitest`
+- **Automation:** Playwright, Puppeteer, Selenium
+- **Fuzzing:** Network Fault Injection, State Fuzzing
+- **CI/CD:** GitHub Actions Matrix Builds, Docker
 
 </td>
 </tr>
@@ -53,53 +54,52 @@ Final-year Computer Science student building **high-reliability backend systems,
 
 <br/>
 
-## 🌟 Featured Backend Projects
+## 🌟 Featured Engineering Flagships
 
 <table>
 <tr>
 <td width="50%">
 
-### 🐋 [WhaleSignal](https://github.com/saman-ghorayshi/whalesignal)
-*Event-Driven On-Chain Intelligence Pipeline*
+### 🔐 [VaultTab](https://github.com/saman-ghorayshi/vault-tab)
+*Zero-Knowledge Encrypted Tab Manager & Passkey Vault (MV3)*
 
-- Architected a 3-worker pipeline (Scanner → Analyst → Bot) on **Cloudflare Workers, Queues, and D1**.
-- Decoupled cron block scanning from multi-provider LLM analysis via asynchronous queues.
-- Reduced AI operating costs by **~80%** using rule-based scoring and template pre-filtering.
-- **67 automated tests** covering queue flow, caching budgets, and failovers.
+- **Hardware Passkeys:** Zero-dependency WebAuthn hardware passkey registration and assertion with raw COSE/CBOR decoding.
+- **Client Encryption:** Zero-knowledge AES-256-GCM + PBKDF2 (600,000 iterations) with salt and IV entropy.
+- **On-Device Machine Learning:** Hand-rolled Word2Vec neural embedder with negative sampling $O(k+1)$, int8 weight quantization, and K-Means clustering in pure JavaScript.
+- **38 automated unit & invariant tests** passing across Node 20/22/24 CI.
 
 </td>
 <td width="50%">
 
-### 🔋 [Battery Music Notifier & Guard](https://github.com/saman-ghorayshi/battery-music-notifier)
-*Cross-Platform Anti-Theft & Intrusion Detection System*
+### 🐋 [WhaleSignal](https://github.com/saman-ghorayshi/whalesignal)
+*Multi-Chain On-Chain Whale Intelligence & Alert Engine*
 
-- Engineered a 4-tier network failover (USB ADB tunnel → UDP beacon → HTTPS Worker Relay → Telegram).
-- Auto-probes local SOCKS5 proxy ports (v2ray, Clash, Hiddify) with handshake verification to survive network censorship.
-- Automated webcam intruder capture on failed Windows logons (Event 4625) with local face verification.
-- **80+ automated tests** verifying socket ACKs, brute-force shields, and rate limits.
+- Architected a 3-worker pipeline (Scanner → Analyst → Bot) across **6 blockchains** (BTC, ETH, BSC, Base, TRON, Solana) running on Cloudflare Workers and D1.
+- Built an adversarial test harness isolating live RPC failovers, swallowed circuit breaker exceptions, and database lock conditions.
+- **265+ automated tests** in `node:test` + daily scheduled CI evaluation runs.
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### 🕵️ [text-steganography](https://github.com/saman-ghorayshi/text-steganography)
-*Multi-Format Encryption & Bitwise Steganography Engine*
+### 📑 [Marinade Finance mSOL Audit](./MARINADE_FINANCE_MSOL_QA_AUDIT.md)
+*DeFi Liquid Staking QA & Economic Invariant Case Study*
 
-- Implemented AES-128 (Fernet) encryption and LSB encoding across PNG pixels, 16-bit PCM WAV samples, and text.
-- Designed a 4-byte big-endian length-framing header for deterministic decoding.
-- Engineered lossy-format rejection guards (rejecting MP3/JPEG) to prevent silent payload corruption.
-- Includes a self-contained Web Crypto client demo and an automated test suite.
+- Audited liquid unstake state machines and Claim Ticket PDA lifecycles on Solana.
+- **Critical Finding:** Discovered that delayed unstakes in the final 2-hour epoch window silently rolled user lockups from ~36h to 80+ hours without dynamic warning.
+- **Slippage Discovery:** Uncovered route opacity between internal reserves and external AMMs that silently cost stakers 1.2%–1.8% in net slippage.
 
 </td>
 <td width="50%">
 
-### 🔍 [JobFiner](https://github.com/saman-ghorayshi/jobfiner)
-*Automated Scraping & Semantic Matcher Pipeline*
+### 🔋 [Battery Guard (Anti-Theft Intrusion System)](https://github.com/saman-ghorayshi/battery-music-notifier)
+*Cross-Platform Anti-Theft & Intrusion Detection System*
 
-- Scrapes and normalizes listings across 5 job platforms with anti-bot measures (human typing, proxy rotation).
-- Implemented TF-IDF and semantic similarity scoring to evaluate job requirements against CV candidate profiles.
-- Backed by **141 automated tests** covering parsing resilience, deduping, and scoring logic.
+- Engineered a 4-tier network failover (USB ADB tunnel → UDP beacon → HTTPS Worker Relay → Telegram).
+- Auto-probes local SOCKS5 proxy ports (v2ray, Clash, Hiddify) with handshake verification to survive hostile network conditions.
+- Automated webcam intruder capture on failed Windows logons (Event 4625) with local face verification.
+- **80+ automated tests** verifying socket ACKs, brute-force shields, and rate limits.
 
 </td>
 </tr>
@@ -108,5 +108,5 @@ Final-year Computer Science student building **high-reliability backend systems,
 <br/>
 
 <div align="center">
-  <sub>Built with precision and tested thoroughly.</sub>
+  <sub>Built with engineering rigor, tested with adversarial scrutiny.</sub>
 </div>
