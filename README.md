@@ -14,7 +14,7 @@ Software & Systems Engineer specialized in **cryptographic privacy tools, high-r
 - 🔐 **Cryptography & Systems:** Zero-dependency implementation of WebAuthn passkey assertion (raw COSE/CBOR binary parsing), client-side AES-256-GCM encryption, and custom on-device quantized neural embeddings.
 - ⚡ **Multi-Chain & Cloud Edge:** Production serverless pipelines across Solana, EVM (Ethereum, Base, BSC, Arbitrum), Bitcoin, and TRON using Cloudflare Workers, Queues, and D1 SQLite.
 
-📬 **Direct Contact:** [Telegram: @saman_ghorayshi](https://t.me/saman_ghorayshi) · [Email](mailto:saman12382usp@gmail.com) · [Portfolio](https://saman-ghorayshi.github.io) · [Twitter/X](https://x.com/saman_ghorayshi)
+📬 **Direct Contact:** [Telegram: @saman_ghorayshi](https://t.me/saman_ghorayshi) · [Portfolio](https://saman-ghorayshi.github.io) · [Twitter/X](https://x.com/saman_ghorayshi)
 
 <br/>
 
@@ -83,23 +83,24 @@ Software & Systems Engineer specialized in **cryptographic privacy tools, high-r
 <tr>
 <td width="50%">
 
-### 📑 [Marinade Finance mSOL Audit](./MARINADE_FINANCE_MSOL_QA_AUDIT.md)
-*DeFi Liquid Staking QA & Economic Invariant Case Study*
-
-- Audited liquid unstake state machines and Claim Ticket PDA lifecycles on Solana.
-- **Critical Finding:** Discovered that delayed unstakes in the final 2-hour epoch window silently rolled user lockups from ~36h to 80+ hours without dynamic warning.
-- **Slippage Discovery:** Uncovered route opacity between internal reserves and external AMMs that silently cost stakers 1.2%–1.8% in net slippage.
-
-</td>
-<td width="50%">
-
-### 🔋 [Battery Guard (Anti-Theft Intrusion System)](https://github.com/saman-ghorayshi/battery-music-notifier)
+### 🔋 [Battery Guard](https://github.com/saman-ghorayshi/battery-music-notifier)
 *Cross-Platform Anti-Theft & Intrusion Detection System*
 
 - Engineered a 4-tier network failover (USB ADB tunnel → UDP beacon → HTTPS Worker Relay → Telegram).
 - Auto-probes local SOCKS5 proxy ports (v2ray, Clash, Hiddify) with handshake verification to survive hostile network conditions.
 - Automated webcam intruder capture on failed Windows logons (Event 4625) with local face verification.
 - **80+ automated tests** verifying socket ACKs, brute-force shields, and rate limits.
+
+</td>
+<td width="50%">
+
+### 🔍 [JobFiner](https://github.com/saman-ghorayshi/jobfiner)
+*Resilient Job Scraping & NLP Semantic Matching Engine*
+
+- Scrapes and normalizes listings across 5 major platforms with anti-bot cadence (human typing, scrolling, proxy routing).
+- TF-IDF and semantic similarity scoring engine to automatically evaluate applicant CV fit against role criteria.
+- Automated pipeline with stealth browser automation and SQLite persistence.
+- **141 automated tests** verifying parser resilience against unexpected DOM mutations and network drops.
 
 </td>
 </tr>
