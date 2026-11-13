@@ -14,7 +14,7 @@ Software & Systems Engineer specialized in **cryptographic privacy tools, high-r
 - 🔐 **Cryptography & Systems:** Zero-dependency implementation of WebAuthn passkey assertion (raw COSE/CBOR binary parsing), client-side AES-256-GCM encryption, and custom on-device quantized neural embeddings.
 - ⚡ **Multi-Chain & Cloud Edge:** Production serverless pipelines across Solana, EVM (Ethereum, Base, BSC, Arbitrum), Bitcoin, and TRON using Cloudflare Workers, Queues, and D1 SQLite.
 
-📬 **Direct Contact:** [Telegram: @saman_ghorayshi](https://t.me/saman_ghorayshi) · [Portfolio](https://saman-ghorayshi.github.io) · [Twitter/X](https://x.com/saman_ghorayshi)
+📬 **Direct Contact:** [Telegram: @uewe5](https://t.me/uewe5) · [Portfolio](https://saman-ghorayshi.github.io) · [Twitter/X](https://x.com/uewe5)
 
 <br/>
 
