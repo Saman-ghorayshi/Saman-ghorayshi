@@ -1,113 +1,67 @@
-<div align="center">
+# Saman Ghorayshi
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:334155&height=120&section=header&text=Systems,%20Web3%20&%20Security%20Engineer&fontSize=28&fontColor=ffffff&fontAlignY=40&desc=Cryptography%20%C2%B7%20WebAuthn%20%C2%B7%20Multi-Chain%20QA%20%C2%B7%20Cloudflare%20Edge%20%C2%B7%20Python&descSize=13&descColor=94a3b8&descAlignY=65&animation=fadeIn" width="100%"/>
+**Backend, Distributed Systems, Applied AI & Adversarial QA Engineer** · Final-year B.Sc. Computer Science @ IUST (Tehran)
 
-</div>
+I build failure-tested systems across **Python (FastAPI), Go, C++20, TypeScript, PostgreSQL, Redis, Cloudflare Workers, Android (Kotlin), and ESP32**—backed by automated test matrices, live telemetry, and reproducible verification.
 
-<br/>
+[Portfolio & CVs](https://saman-ghorayshi.github.io) · [Telegram (@uewe5)](https://t.me/uewe5) · [X (@uewe5)](https://x.com/uewe5) · [Email](mailto:saman12382usp@gmail.com)
 
-## 👨‍💻 About Me
+---
 
-Software & Systems Engineer specialized in **cryptographic privacy tools, high-reliability edge pipelines, and adversarial Web3 / DeFi quality assurance**.
+### Production & Research Highlights
 
-- 🛡️ **Test-Driven & Adversarial:** 350+ automated unit, fuzzing, and live integration tests across production repositories. Passionate about uncovering the silent consensus errors, race conditions, and RPC dropouts that unit tests miss.
-- 🔐 **Cryptography & Systems:** Zero-dependency implementation of WebAuthn passkey assertion (raw COSE/CBOR binary parsing), client-side AES-256-GCM encryption, and custom on-device quantized neural embeddings.
-- ⚡ **Multi-Chain & Cloud Edge:** Production serverless pipelines across Solana, EVM (Ethereum, Base, BSC, Arbitrum), Bitcoin, and TRON using Cloudflare Workers, Queues, and D1 SQLite.
+- **HR Box (Zitech) — Backend & AI Engineer (Oct 2026 – Present):** Shipped production FastAPI + PostgreSQL 16 + React 19 microservices—Protocol Reading control plane (8 Alembic migrations, 38 OpenAPI 3.1 endpoints, idempotent Didar CRM outbox worker, Fernet-encrypted live settings, **134 tests**) and 4-hour BigBlueButton Persian STT Meeting Minutes (**157 tests**, Word-matching A4 RTL PDF export).
+- **Persian Poetry RLVR (IUST B.Sc. Thesis):** Audited **1.61M Ganjoor couplets** & P3R/Chaame corpora; deterministic rhyme/radif verifiers scored **0.9864 rhyme F1 / 0.9593 radif F1**; Kaggle Dual-T4 Stage-3 RLVR-v2 (`sft_ref` + ParsBERT reward, 720 rollouts) achieved **7/10 V3 rhyme & 0.8720 V3 rank** on held-out `P01–P10` vs **0/10 & 0.2820** for frontier `Qwen3-14B`.
+- **Rahyab ([Live Engine](https://rahyab-tehran.charonam.workers.dev/)):** 70k-LOC real-time Tehran Bus/BRT/Metro multimodal router (time-dependent Dijkstra/RAPTOR, dated-timetable arrive-by planning, `/meet`, **2,000+ automated tests**).
+- **Offline Konkur PWA ([Live App](https://konkur-bot.charonam.workers.dev/app)):** Zero-internet IndexedDB exam runner with +3/−1 scoring, idempotent UUID sync outbox, and **139 automated tests**.
 
-📬 **Direct Contact:** [Telegram: @uewe5](https://t.me/uewe5) · [Portfolio](https://saman-ghorayshi.github.io) · [Twitter/X](https://x.com/uewe5)
+---
 
-<br/>
+### Flagship Public Repositories
 
-## 🛠️ Core Tech Stack
+| Repository | Stack | Verified Proof & Live Links |
+|---|---|---|
+| **[bidar](https://github.com/Saman-ghorayshi/bidar)** | Python · Kotlin · CF Workers · Node | Cross-platform anti-theft & censorship-resilient relay suite (`bidar_core` SDK + AndroidKeyStore ECDSA P-256 + **208 pytest + 10 Worker tests**, **11/11 CI matrix + APK + Gitleaks green**). |
+| **[whalesignal](https://github.com/Saman-ghorayshi/whalesignal)** | JS · Python · CF Workers · D1 | Multi-chain on-chain whale intelligence & LLM alert pipeline across 6 chains (**259 tests**, **112,000+ live tracked whales**) · [Live Portal](https://saman-ghorayshi.github.io/whalesignal/) |
+| **[vault-tab](https://github.com/Saman-ghorayshi/vault-tab)** | JS · WebAuthn · AES-256-GCM · MV3 | Zero-knowledge encrypted tab vault with raw COSE/CBOR hardware passkeys & on-device quantized Word2Vec search (**60 tests**) · [Live Demo](https://saman-ghorayshi.github.io/vault-tab/) |
+| **[keeperhub-sentinel](https://github.com/Saman-ghorayshi/keeperhub-sentinel)** | Python · Aave V3 · MCP · Pytest | Autonomous Aave V3 health-factor monitor & auto-rebalancer using SHA3-256 Intent-Commit-Verify hashing (**233 tests**) · [Live Site](https://saman-ghorayshi.github.io/keeperhub-sentinel/) |
+| **[text-steganography](https://github.com/Saman-ghorayshi/text-steganography)** | Python · Web Crypto · Binary I/O | 5-layer encrypted steganography across text, PNG LSB & 16-bit PCM WAV (**142 tests**) · [Live Web Crypto Demo](https://saman-ghorayshi.github.io/text-steganography/) |
+| **[EntropyEngine](https://github.com/Saman-ghorayshi/EntropyEngine)** | C++20 · CMake · CTest · raylib | A* state-space search solver & visualizer using custom `std::hash<GameState>` canonicalization (**~100× search-space reduction**). |
+| **[jobfiner](https://github.com/Saman-ghorayshi/jobfiner)** | Python · Selenium · TF-IDF / LLM | Multi-board job scraper, semantic CV fit scorer, terminal dashboard & automation (**141 tests**). |
+| **[undetect](https://github.com/Saman-ghorayshi/undetect)** | Python · Computer Vision · FFT | 6-stage AI-detector robustness & blind-spot evaluation pipeline (**60 tests**) · [Live Research Page](https://saman-ghorayshi.github.io/undetect/) |
+
+---
+
+### Core Stack
 
 <table>
 <tr>
 <td valign="top" width="33%">
 
-**Blockchains & Security**
-- **Solana** (Anchor, PDAs, Claim Tickets)
-- **EVM** (Ethereum, Base, BSC, Arbitrum)
-- **Bitcoin & TRON** (Mempool & Block RPCs)
-- **Crypto:** AES-256-GCM, PBKDF2, WebAuthn
+**Backend & Distributed Systems**
+- Python (FastAPI, SQLAlchemy, asyncio)
+- Go 1.22+ (`pgx`, reverse proxy) · C++20
+- TypeScript / Node.js · CF Workers (D1, R2)
+- PostgreSQL 16 (Alembic) · Redis Lua
 
 </td>
 <td valign="top" width="33%">
 
-**Backend & Reliability**
-- **Languages:** Python (AsyncIO, FastAPI), TypeScript
-- **Cloud/Edge:** Cloudflare Workers, D1 SQLite, R2
-- **Patterns:** Outbox Queues, Circuit Breakers, Idempotency
-- **Databases:** PostgreSQL, SQLite, Redis
+**Applied AI, NLP & Hardware**
+- PyTorch · RLVR / GRPO · Kaggle Dual-T4
+- LLM APIs (OpenAI, Gemini, Groq)
+- Whisper / Persian STT · OpenVINO
+- ESP32-S3 (TinyUSB, ESP-NOW, BLE)
 
 </td>
 <td valign="top" width="33%">
 
-**QA & Test Automation**
-- **Testing:** `node:test`, `pytest`, `vitest`
-- **Automation:** Playwright, Puppeteer, Selenium
-- **Fuzzing:** Network Fault Injection, State Fuzzing
-- **CI/CD:** GitHub Actions Matrix Builds, Docker
+**Security, Web3 & Adversarial QA**
+- Solana (PDAs) · EVM · Aave V3 · BTC/TRON
+- AndroidKeyStore P-256 · WebAuthn · AES-GCM
+- Playwright · Pytest · Vitest · `node:test`
+- Docker · Caddy · Keycloak · GitHub Actions
 
 </td>
 </tr>
 </table>
-
-<br/>
-
-## 🌟 Featured Engineering Flagships
-
-<table>
-<tr>
-<td width="50%">
-
-### 🔐 [VaultTab](https://github.com/saman-ghorayshi/vault-tab)
-*Zero-Knowledge Encrypted Tab Manager & Passkey Vault (MV3)*
-
-- **Hardware Passkeys:** Zero-dependency WebAuthn hardware passkey registration and assertion with raw COSE/CBOR decoding.
-- **Client Encryption:** Zero-knowledge AES-256-GCM + PBKDF2 (600,000 iterations) with salt and IV entropy.
-- **On-Device Machine Learning:** Hand-rolled Word2Vec neural embedder with negative sampling $O(k+1)$, int8 weight quantization, and K-Means clustering in pure JavaScript.
-- **38 automated unit & invariant tests** passing across Node 20/22/24 CI.
-
-</td>
-<td width="50%">
-
-### 🐋 [WhaleSignal](https://github.com/saman-ghorayshi/whalesignal)
-*Multi-Chain On-Chain Whale Intelligence & Alert Engine*
-
-- Architected a 3-worker pipeline (Scanner → Analyst → Bot) across **6 blockchains** (BTC, ETH, BSC, Base, TRON, Solana) running on Cloudflare Workers and D1.
-- Built an adversarial test harness isolating live RPC failovers, swallowed circuit breaker exceptions, and database lock conditions.
-- **265+ automated tests** in `node:test` + daily scheduled CI evaluation runs.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🔋 [Battery Guard](https://github.com/saman-ghorayshi/battery-music-notifier)
-*Cross-Platform Anti-Theft & Intrusion Detection System*
-
-- Engineered a 4-tier network failover (USB ADB tunnel → UDP beacon → HTTPS Worker Relay → Telegram).
-- Auto-probes local SOCKS5 proxy ports (v2ray, Clash, Hiddify) with handshake verification to survive hostile network conditions.
-- Automated webcam intruder capture on failed Windows logons (Event 4625) with local face verification.
-- **80+ automated tests** verifying socket ACKs, brute-force shields, and rate limits.
-
-</td>
-<td width="50%">
-
-### 🔍 [JobFiner](https://github.com/saman-ghorayshi/jobfiner)
-*Resilient Job Scraping & NLP Semantic Matching Engine*
-
-- Scrapes and normalizes listings across 5 major platforms with anti-bot cadence (human typing, scrolling, proxy routing).
-- TF-IDF and semantic similarity scoring engine to automatically evaluate applicant CV fit against role criteria.
-- Automated pipeline with stealth browser automation and SQLite persistence.
-- **141 automated tests** verifying parser resilience against unexpected DOM mutations and network drops.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-  <sub>Built with engineering rigor, tested with adversarial scrutiny.</sub>
-</div>
