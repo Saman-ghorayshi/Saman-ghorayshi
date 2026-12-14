@@ -21,6 +21,7 @@ I build failure-tested systems across **Python (FastAPI), Go, C++20, TypeScript,
 
 | Repository | Stack | Verified Proof & Live Links |
 |---|---|---|
+| **[edge-gateway](https://github.com/Saman-ghorayshi/edge-gateway)** | Go · Redis Lua · Postgres · K8s | High-concurrency API gateway & reverse proxy for bad networks: isolated primary/backup failover, atomic Redis Lua limiters, TLS 1.3/mTLS, Prometheus histograms (**12/12 Go packages + live E2E failover verified**) · [Live Docs](https://saman-ghorayshi.github.io/edge-gateway/) |
 | **[bidar](https://github.com/Saman-ghorayshi/bidar)** | Python · Kotlin · CF Workers · Node | Cross-platform anti-theft & censorship-resilient relay suite (`bidar_core` SDK + AndroidKeyStore ECDSA P-256 + **208 pytest + 10 Worker tests**, **11/11 CI matrix + APK + Gitleaks green**). |
 | **[whalesignal](https://github.com/Saman-ghorayshi/whalesignal)** | JS · Python · CF Workers · D1 | Multi-chain on-chain whale intelligence & LLM alert pipeline across 6 chains (**259 tests**, **112,000+ live tracked whales**) · [Live Portal](https://saman-ghorayshi.github.io/whalesignal/) |
 | **[vault-tab](https://github.com/Saman-ghorayshi/vault-tab)** | JS · WebAuthn · AES-256-GCM · MV3 | Zero-knowledge encrypted tab vault with raw COSE/CBOR hardware passkeys & on-device quantized Word2Vec search (**60 tests**) · [Live Demo](https://saman-ghorayshi.github.io/vault-tab/) |
