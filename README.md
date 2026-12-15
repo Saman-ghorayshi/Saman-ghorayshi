@@ -4,7 +4,7 @@
 
 I build failure-tested systems across **Python (FastAPI), Go, C++20, TypeScript, PostgreSQL, Redis, Cloudflare Workers, Android (Kotlin), and ESP32**—backed by automated test matrices, live telemetry, and reproducible verification.
 
-[Portfolio & CVs](https://saman-ghorayshi.github.io) · [Telegram (@uewe5)](https://t.me/uewe5) · [X (@uewe5)](https://x.com/uewe5) · [Email](mailto:saman12382usp@gmail.com)
+[Portfolio & CVs](https://saman-ghorayshi.github.io) · [Telegram (@uewe5)](https://t.me/uewe5) · [X (@euewe5)](https://x.com/euewe5) · [Email](mailto:saman12382usp@gmail.com)
 
 ---
 
