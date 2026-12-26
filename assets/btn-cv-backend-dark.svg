@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="38" viewBox="0 0 168 38" role="img" aria-label="BACKEND &amp; AI CV">
+  <rect x="0.75" y="0.75" width="166.5" height="36.5" rx="7" fill="#120f0c" stroke="#30271d" stroke-width="1.2"/>
+  <g transform="translate(13, 11.5)" fill="none" stroke="#d6a154" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 7.5 2 L 7.5 11 M 4 8 L 7.5 11.5 L 11 8 M 2.5 13.5 L 12.5 13.5"/>
+  </g>
+  <text x="35" y="23.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" letter-spacing="0.9" fill="#ece5d8">BACKEND &amp; AI CV</text>
+</svg>

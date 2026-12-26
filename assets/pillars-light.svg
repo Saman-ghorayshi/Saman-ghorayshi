@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="214" viewBox="0 0 1200 214" role="img" aria-label="Engineering Proof Ledger across Backend, Applied AI, Edge Systems and Web3 QA">
+  <defs>
+    <style>
+      .serif { font-family: Georgia, "Times New Roman", Times, serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="1198.5" height="212.5" rx="12" fill="#fcfaf5" stroke="#dcd2c0" stroke-width="1.2"/>
+  
+  <g>
+    <text x="26.0" y="40" class="mono" font-size="10.2" letter-spacing="1.4" fill="#8f5312">01 / PRODUCTION BACKEND</text>
+    <text x="26.0" y="78" class="serif" font-size="28" fill="#17130e">3,599+ Tests</text>
+    <rect x="26.0" y="92" width="248.0" height="2.2" fill="#e6decf" rx="1"/>
+    <rect x="26.0" y="92" width="233.1" height="2.2" fill="#8f5312" rx="1"/>
+    <text x="26.0" y="122" class="sans" font-size="12" fill="#17130e">VoIP AI CAS Outbox (2,796+239 · 140ms)</text>
+    <text x="26.0" y="146" class="sans" font-size="12" fill="#5d5244">.NET 10 / PG17 (273 int · 28 CDP QA)</text>
+    <text x="26.0" y="170" class="sans" font-size="12" fill="#5d5244">HR Box FastAPI + BBB STT (291 tests)</text>
+  </g><line x1="300.0" y1="18" x2="300.0" y2="196" stroke="#e6decf" stroke-width="1"/>
+  <g>
+    <text x="326.0" y="40" class="mono" font-size="10.2" letter-spacing="1.4" fill="#8f5312">02 / APPLIED AI &amp; RLVR</text>
+    <text x="326.0" y="78" class="serif" font-size="28" fill="#17130e">0.982 Rank</text>
+    <rect x="326.0" y="92" width="248.0" height="2.2" fill="#e6decf" rx="1"/>
+    <rect x="326.0" y="92" width="223.2" height="2.2" fill="#8f5312" rx="1"/>
+    <text x="326.0" y="122" class="sans" font-size="12" fill="#17130e">Shaer-Fa 9B · Dual-Adapter DDPO</text>
+    <text x="326.0" y="146" class="sans" font-size="12" fill="#5d5244">21/30 (70%) Qafiyeh · 18/20 V9.2 Eval</text>
+    <text x="326.0" y="170" class="sans" font-size="12" fill="#5d5244">1.61M Ganjoor Audited · 0 Copies</text>
+  </g><line x1="600.0" y1="18" x2="600.0" y2="196" stroke="#e6decf" stroke-width="1"/>
+  <g>
+    <text x="626.0" y="40" class="mono" font-size="10.2" letter-spacing="1.4" fill="#8f5312">03 / RESILIENT EDGE</text>
+    <text x="626.0" y="78" class="serif" font-size="28" fill="#17130e">5 Live Fleets</text>
+    <rect x="626.0" y="92" width="248.0" height="2.2" fill="#e6decf" rx="1"/>
+    <rect x="626.0" y="92" width="218.2" height="2.2" fill="#8f5312" rx="1"/>
+    <text x="626.0" y="122" class="sans" font-size="12" fill="#17130e">Rahyab Router (70k LOC · 2,000+ tests)</text>
+    <text x="626.0" y="146" class="sans" font-size="12" fill="#5d5244">BIDAR v2.6 (218 tests · P-256 · CI 11/11)</text>
+    <text x="626.0" y="170" class="sans" font-size="12" fill="#5d5244">edge-gateway (Go) · NewsCurator v10</text>
+  </g><line x1="900.0" y1="18" x2="900.0" y2="196" stroke="#e6decf" stroke-width="1"/>
+  <g>
+    <text x="926.0" y="40" class="mono" font-size="10.2" letter-spacing="1.4" fill="#8f5312">04 / WEB3 &amp; ADVERSARIAL QA</text>
+    <text x="926.0" y="78" class="serif" font-size="28" fill="#17130e">696+ QA Tests</text>
+    <rect x="926.0" y="92" width="248.0" height="2.2" fill="#e6decf" rx="1"/>
+    <rect x="926.0" y="92" width="213.3" height="2.2" fill="#8f5312" rx="1"/>
+    <text x="926.0" y="122" class="sans" font-size="12" fill="#17130e">SONAR 6-Chain (335 tests · 90x D1 opt)</text>
+    <text x="926.0" y="146" class="sans" font-size="12" fill="#5d5244">KeeperHub Aave V3 Sentinel (233 tests)</text>
+    <text x="926.0" y="170" class="sans" font-size="12" fill="#5d5244">VaultTab WebAuthn · Text-Stego (142)</text>
+  </g>
+</svg>
