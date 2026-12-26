@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="112" height="38" viewBox="0 0 112 38" role="img" aria-label="X @uewe5">
-  <rect x="0.75" y="0.75" width="110.5" height="36.5" rx="7" fill="#fcfaf5" stroke="#d4c8b4" stroke-width="1.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="38" viewBox="0 0 120 38" role="img" aria-label="X @euewe5">
+  <rect x="0.75" y="0.75" width="118.5" height="36.5" rx="7" fill="#fcfaf5" stroke="#d4c8b4" stroke-width="1.2"/>
   <g transform="translate(13, 11.5)" fill="none" stroke="#8f5312" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
     <path d="M 2.5 2.5 L 12.5 12.5 M 12.5 2.5 L 2.5 12.5"/>
   </g>
-  <text x="35" y="23.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" letter-spacing="0.9" fill="#1e1913">X @uewe5</text>
+  <text x="35" y="23.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" letter-spacing="0.9" fill="#1e1913">X @euewe5</text>
 </svg>

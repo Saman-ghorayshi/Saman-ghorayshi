@@ -38,11 +38,11 @@
     <img alt="Telegram @uewe5" src="./assets/btn-telegram-dark.svg" height="36">
   </picture>
 </a>&nbsp;
-<a href="https://x.com/uewe5">
+<a href="https://x.com/euewe5">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-x-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/btn-x-light.svg">
-    <img alt="X @uewe5" src="./assets/btn-x-dark.svg" height="36">
+    <img alt="X @euewe5" src="./assets/btn-x-dark.svg" height="36">
   </picture>
 </a>&nbsp;
 <a href="mailto:saman12382usp@gmail.com">
