@@ -71,9 +71,8 @@
 - **Multi-Tenant `.NET 10` / PostgreSQL 17 e-Signature &amp; Billing:** Fixed wallet concurrency (`FOR UPDATE` / `SKIP LOCKED`), froze tariff snapshots for idempotent payment callbacks, ran canary schema migrations (`002→006`), and lazy-split the React bundle (`545 KB → 283 KB`).
 - **HR Box Microservices (Zitech):** Built a FastAPI + PostgreSQL 16 + React 19 protocol-reading control plane with Fernet-encrypted live settings and a 4-hour BigBlueButton Persian STT pipeline exporting Word-matched A4 RTL PDFs.
 - **Shaer-Fa 9B — Classical Persian Poetry (IUST B.Sc. Thesis):** Audited **1.61M Ganjoor couplets** to build zero-leak `shaer_fa_v3` (**33.5k train / 1.8k val, 130 meters**), deterministic rhyme/radif verifiers (**0.9864 / 0.9593 F1**), and Dual-Adapter DDPO on `Qwen3.5-9B` (**0.982 rank, 70% strict qafiyeh, 0 copies; 18/20 unseen strict-dual**).
-- **Live Edge Products:** **[Rahyab](https://rahyab-tehran.charonam.workers.dev/)** (live Tehran Bus, BRT, and Metro arrival times &amp; route planning) · **[Offline Konkur PWA](https://konkur-bot.charonam.workers.dev/app)** (browser exam runner working offline via IndexedDB with local sync) · **NewsCurator** (Cloudflare Workers + D1 tech news aggregator).
+- **Live Edge Products:** **[Rahyab](https://rahyab-tehran.charonam.workers.dev/)** (live Tehran Bus, BRT, and Metro arrival times &amp; route planning) · **NewsCurator** (Cloudflare Workers + D1 tech news aggregator).
 - **Bilingual HR Resume Matcher:** FastAPI + React recruiting app that parses Persian/English CVs, ranks candidates against job rubrics, and runs locally in Docker (private university software-design course repo).
-- **ESP32-S3 Hardware Prototypes:** Embedded USB HID, ESP-NOW, and BLE experiments built on TinyUSB and ESP-IDF / Arduino.
 
 <div align="center">
 <picture>
@@ -87,11 +86,11 @@
 
 | Repository | Stack | What it does &amp; Live Links |
 |---|---|---|
-| **[edge-gateway](https://github.com/Saman-ghorayshi/edge-gateway)** | Go 1.25 · Redis Lua · Postgres · K8s | Reverse proxy and API gateway built for flaky WAN links with primary/backup failover, atomic Redis Lua rate limits, TLS 1.3/mTLS, and Prometheus metrics · [Docs](https://saman-ghorayshi.github.io/edge-gateway/) |
-| **[bidar](https://github.com/Saman-ghorayshi/bidar)** | Python · Kotlin · CF Workers · Node | Cross-device laptop and phone alarm relay with AndroidKeyStore ECDSA P-256 hardware disarm keys · [Console](https://saman-ghorayshi.github.io/bidar/) |
+| **[edge-gateway](https://github.com/Saman-ghorayshi/edge-gateway)** | Go 1.25 · Redis Lua · Postgres · K8s | Reverse proxy and API gateway built for flaky WAN links with primary/backup failover, atomic Redis Lua rate limits, TLS 1.3/mTLS, and Prometheus metrics · [Walkthrough](https://saman-ghorayshi.github.io/edge-gateway/) |
+| **[bidar](https://github.com/Saman-ghorayshi/bidar)** | Python · Kotlin · CF Workers · Node | Cross-device laptop and phone alarm relay with AndroidKeyStore ECDSA P-256 hardware disarm keys · [Project Page](https://saman-ghorayshi.github.io/bidar/) |
 | **[whalesignal](https://github.com/Saman-ghorayshi/whalesignal)** | JS · Python · CF Workers · D1 · R2 | **SONAR** — tracks large wallet moves across six blockchains (BTC, ETH, SOL, TRON, BSC, Base) with ~90× fewer D1 row reads and live market snapshots · [Portal](https://saman-ghorayshi.github.io/whalesignal/) |
-| **[vault-tab](https://github.com/Saman-ghorayshi/vault-tab)** | JS · WebAuthn · AES-256-GCM · MV3 | Zero-knowledge encrypted browser tab vault using hardware passkeys (COSE/CBOR) and local quantized Word2Vec search · [Demo](https://saman-ghorayshi.github.io/vault-tab/) |
-| **[keeperhub-sentinel](https://github.com/Saman-ghorayshi/keeperhub-sentinel)** | Python · Aave V3 · MCP | Aave V3 health-factor monitor and auto-rebalancer using SHA3-256 Intent-Commit-Verify hashing · [Site](https://saman-ghorayshi.github.io/keeperhub-sentinel/) |
+| **[vault-tab](https://github.com/Saman-ghorayshi/vault-tab)** | JS · WebAuthn · AES-256-GCM · MV3 | Zero-knowledge encrypted browser tab vault using hardware passkeys (COSE/CBOR) and local quantized Word2Vec search · [Preview](https://saman-ghorayshi.github.io/vault-tab/) |
+| **[keeperhub-sentinel](https://github.com/Saman-ghorayshi/keeperhub-sentinel)** | Python · Aave V3 · MCP | Aave V3 health-factor monitor and auto-rebalancer using SHA3-256 Intent-Commit-Verify hashing · [Walkthrough](https://saman-ghorayshi.github.io/keeperhub-sentinel/) |
 | **[text-steganography](https://github.com/Saman-ghorayshi/text-steganography)** | Python · Web Crypto · Binary I/O | Password-encrypts and hides text inside Unicode, PNG LSB, or 16-bit PCM WAV files directly in the browser, with steganalysis checks · [Demo](https://saman-ghorayshi.github.io/text-steganography/) |
 | **[undetect](https://github.com/Saman-ghorayshi/undetect)** | Python · Computer Vision · FFT | Measures how well open-source AI image detectors catch partial face edits across a 6-stage pipeline · [Results](https://saman-ghorayshi.github.io/undetect/) |
 | **[EntropyEngine](https://github.com/Saman-ghorayshi/EntropyEngine)** | C++20 · CMake · raylib | Canonical A* state-space search solver and visualizer using `std::hash<GameState>` symmetry folding (~100× smaller search space) |
